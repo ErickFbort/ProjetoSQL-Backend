@@ -1,0 +1,6 @@
+@ProcessosApi_HostAddress = http://localhost:5236
+
+GET {{ProcessosApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
